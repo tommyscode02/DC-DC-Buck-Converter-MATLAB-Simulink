@@ -8,21 +8,14 @@ The Simulink model is organized into three subsystems in a single file (`buck.sl
 `buck efficiency` — input/output power measurements for efficiency investigation.
 > **Project status:** Steady-state, component-sensitivity, and load-step results have been analyzed. The efficiency/power-balance section is still under validation; no verified efficiency value is reported here.
 Design Specifications
-Parameter	Symbol	Value
-Input voltage	$V_{in}$	24 V
-Target output voltage	$V_{out}$	12 V
-Nominal output power	$P_{out}$	60 W
-Nominal load resistance	$R$	2.4 Ω
-Switching frequency	$f_s$	50 kHz
-Duty cycle	$D$	0.5
-Inductance	$L$	120 µH
-Output capacitance	$C$	47 µF
-Simulation duration	$t_{sim}$	20 ms
-Conduction mode	—	Continuous Conduction Mode (CCM)
+Parameter	Symbol	Value Input voltage	$V_{in}$	24 V Target output voltage	$V_{out}$	12 V Nominal output power	$P_{out}$	60 W Nominal load resistance	$R$	2.4 Ω Switching frequency	$f_s$	50 kHz Duty cycle	$D$	0.5 Inductance	$L$	120 µH Output capacitance	$C$	47 µF Simulation duration	$t_{sim}$	20 ms Conduction mode	—	Continuous Conduction Mode (CCM)
 For an ideal buck converter operating in CCM:
 $$V_{out} \approx D V_{in}$$
+
 $$\Delta I_L \approx \frac{(V_{in}-V_{out})D}{Lf_s}$$
+
 $$\Delta V_{out} \approx \frac{\Delta I_L}{8Cf_s}$$
+
 These expressions are used as reference values for the simulation results. They neglect nonideal component effects and capacitor ESR.
 Simulation Model
 The model uses a DC voltage source, a controlled semiconductor switch, a freewheeling diode, an inductor, an output capacitor, and a resistive load. Voltage and current sensors provide signals for post-processing in MATLAB.
