@@ -31,32 +31,9 @@ Peak-to-peak output-voltage ripple	53.19 mV	52.13 mV
 The close agreement between the theoretical and simulated ripple values supports the steady-state design calculations under the near-ideal component assumptions.
 Component Sensitivity
 The influence of the inductor and output capacitor was investigated by varying their values while keeping the remaining nominal parameters fixed.
-Inductance sweep
-Inductance	Theoretical current ripple	Simulated current ripple
-47 µH	2.5532 A	2.5623 A
-120 µH	1.0000 A	1.0013 A
-220 µH	0.5455 A	0.5458 A
-470 µH	0.2553 A	0.2554 A
-Capacitance sweep
-Capacitance	Theoretical voltage ripple	Simulated voltage ripple
-10 µF	250.00 mV	241.85 mV
-22 µF	113.64 mV	111.17 mV
-47 µF	53.19 mV	52.13 mV
-100 µF	25.00 mV	24.50 mV
+
 Increasing inductance reduces current ripple; increasing capacitance reduces output-voltage ripple, consistent with the ideal CCM relationships.
 Dynamic Load-Step Response
-At 10 ms, the load resistance is reduced from approximately 4.8 Ω to 2.4 Ω.
-Metric	Simulated result
-Output voltage before load step	11.9981 V
-Output voltage after settling	11.9968 V
-Minimum output voltage during transient	9.4014 V
-Maximum output voltage during transient	12.8693 V
-Voltage undershoot	2.5967 V (21.64%)
-Voltage overshoot	0.8726 V (7.27%)
-Inductor current before step	2.4994 A
-Inductor current after settling	4.9934 A
-Peak inductor current	6.3160 A
-Settling time (±2% criterion, averaged voltage)	0.642 ms
 The transient demonstrates the response of the simulated open-loop converter to a sudden increase in load. Closed-loop voltage regulation is outside the scope of this version.
 Results and Figures
 The `Results/` directory contains exported simulation plots, including:
