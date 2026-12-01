@@ -3,13 +3,17 @@ Modeling, steady-state verification, parameter sensitivity, dynamic response, an
 Project Overview
 This project investigates the design and behavior of a DC–DC buck converter using MATLAB/Simulink and Simscape Electrical. It combines theoretical calculations with time-domain simulations to assess output-voltage regulation, inductor-current ripple, component selection, and response to a load change.
 The Simulink model is organized into three subsystems in a single file (`buck.slx`):
+
 `Buck converter` — nominal operation and steady-state analysis.
+
 `Buck dynamic` — transient response to a step change in load resistance.
+
 `buck efficiency` — input/output power measurements for efficiency investigation.
 > **Project status:** Steady-state, component-sensitivity, and load-step results have been analyzed. The efficiency/power-balance section is still under validation; no verified efficiency value is reported here.
 Design Specifications
 Parameter	Symbol	Value Input voltage	$V_{in}$	24 V Target output voltage	$V_{out}$	12 V Nominal output power	$P_{out}$	60 W Nominal load resistance	$R$	2.4 Ω Switching frequency	$f_s$	50 kHz Duty cycle	$D$	0.5 Inductance	$L$	120 µH Output capacitance	$C$	47 µF Simulation duration	$t_{sim}$	20 ms Conduction mode	—	Continuous Conduction Mode (CCM)
 For an ideal buck converter operating in CCM:
+
 $$V_{out} \approx D V_{in}$$
 
 $$\Delta I_L \approx \frac{(V_{in}-V_{out})D}{Lf_s}$$
